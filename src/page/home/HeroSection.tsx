@@ -15,7 +15,7 @@ export const HeroSection = () => {
       <FlyingFlowers />
       <div className="flex flex-col space-y-2 items-center mt-4  ">
         <ImageContainer
-          src="/luan.jpg"
+          src="/luan.png"
           className="w-1/2 h-1/2 object-cover rounded-3xl"
         />
       </div>
